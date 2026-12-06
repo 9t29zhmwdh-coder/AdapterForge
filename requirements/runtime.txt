@@ -78,14 +78,11 @@ httpcore==1.0.9 \
 httpx==0.28.1 \
     --hash=sha256:75e98c5f16b0f35b567856f597f06ff2270a374470a5c2392242528e3e3e42fc \
     --hash=sha256:d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad
-    # via
-    #   -c ../af-cons.txt
-    #   huggingface-hub
+    # via huggingface-hub
 huggingface-hub==1.33.0 \
     --hash=sha256:04e434b06e100eddbce9a6e817d72693a7884b10a79bd67ab48080d5c07eb899 \
     --hash=sha256:367be21a201db9523eddf8aeac7048f2602c1b308691c97640d5e72ed188007e
     # via
-    #   -c ../af-cons.txt
     #   tokenizers
     #   transformers
 idna==3.21 \
@@ -335,9 +332,7 @@ mlx==0.32.5 ; sys_platform == 'darwin' \
 mlx-lm==0.31.3 \
     --hash=sha256:61eb0e3ba09444f77f874aff295401d7ccd20b39495cbbce0c782a15474ce733 \
     --hash=sha256:758cfddf1180053b7613db76fad3d246a331a2a905808e1164a275621fc983b8
-    # via
-    #   -c ../af-cons.txt
-    #   adapterforge (pyproject.toml)
+    # via adapterforge (pyproject.toml)
 mlx-metal==0.32.5 ; sys_platform == 'darwin' \
     --hash=sha256:4d1803083d1d04092ebb0fdbc1e204bbc6c4c1ddce3732a2409b33ff3b04e26c \
     --hash=sha256:4dc95a2960b5431ceb8f6a1bd7621449c09b71c43a4b864c92dbbf7ec8e01570 \
